@@ -1,5 +1,9 @@
 # Erdős Problem #942 — exact maximum of h(n) for n ≤ 10¹⁰
 
+## Correction / follow-up (2026-12-25)
+
+Correction / follow-up (2026-12-25, review): the list of locations with h(n)=12 below matches submission zktpyu, which already covered the range up to 10^12. This census to 10^10 is therefore already covered by that earlier work; it stands only as an independent reproduction on the smaller range, and the novelty claim in the text below is withdrawn.
+
 **Partial result only.** This does not solve Erdős Problem #942 and is not
 a prize claim.
 
