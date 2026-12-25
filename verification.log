@@ -1,0 +1,8 @@
+Clean-copy test 2026-12-24: copied publish-942 to /tmp/clean-942,
+gcc -O2 -o census942 census942.c -lm,
+./census942 200000 200000 -> MAXH=8 ARGMAX=17329 FNV=d5f79a3e257dc88c
+SHA256_H=9218863bd65eaecf7972d97e7b0209c5ec3a2b37add043ff17f6456ddace4fa0
+python3 verify942.py 200000 472532614 12 -> identical MAX/HIST/FNV/SHA,
+witness h=12 PASS (12 powerful numbers listed), negative control rejected.
+Full run validation: N=10^9 reproduces July 2026 events=1171766332 and
+SHA256 d04a9b29d9b1d18d62aeae6a78be5c5d029039f1f2b12f0f52b935dc2fb9e865.
